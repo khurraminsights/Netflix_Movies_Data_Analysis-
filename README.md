@@ -1,6 +1,18 @@
-# Netflix Movies and TV Shows Data Analysis using SQL
+# Netflix · Film and TV catalogue in SQL
 
-![](https://github.com/najirh/netflix_sql_project/blob/main/logo.png)
+The schema, title data and SQL questions are included here. Start with the schema and confirm one row per title before expanding multi-value fields such as country. Counting expanded rows can double-count a title.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [Business Problems Netflix.sql](./Business%20Problems%20Netflix.sql)
+- [Netflix_Movies_Data_Analysis.sql](./Netflix_Movies_Data_Analysis.sql)
+- [Schemas.sql](./Schemas.sql)
+- [logo.png](./logo.png)
+- [netflix_titles.csv](./netflix_titles.csv)
+
+![Netflix](./logo.png)
 
 ## Overview
 This project involves a comprehensive analysis of Netflix's movies and TV shows data using SQL. The goal is to extract valuable insights and answer various business questions based on the dataset. The following README provides a detailed account of the project's objectives, business problems, solutions, findings, and conclusions.
@@ -264,7 +276,6 @@ GROUP BY category;
 - **Content Categorization:** Categorizing content based on specific keywords helps in understanding the nature of content available on Netflix.
 
 This analysis provides a comprehensive view of Netflix's content and can help inform content strategy and decision-making.
-
 
 
 ## This Project is designed and made by Khurram Naveed using SQL 
